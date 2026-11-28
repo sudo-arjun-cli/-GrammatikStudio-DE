@@ -1,0 +1,177 @@
+:root {
+  /* Raw Light Tokens */
+  --bg-page-light: #faf9f6;
+  --bg-surface-light: #ffffff;
+  --bg-subtle-light: #f2efe9;
+  --bg-elevated-light: #ffffff;
+  --border-light: #e2ddd3;
+  --border-strong-light: #c8c0b2;
+
+  --text-primary-light: #18181b;
+  --text-secondary-light: #4b5563;
+  --text-muted-light: #6b7280;
+
+  --accent-light: #1d4ed8;
+  --accent-hover-light: #1e40af;
+  --accent-soft-light: #eff6ff;
+  --accent-ink-light: #ffffff;
+
+  --masc-light: #1d4ed8;
+  --masc-bg-light: #eff6ff;
+  --fem-light: #be123c;
+  --fem-bg-light: #fff1f2;
+  --neut-light: #047857;
+  --neut-bg-light: #ecfdf5;
+  --plur-light: #b45309;
+  --plur-bg-light: #fffbeb;
+
+  --success-light: #15803d;
+  --success-bg-light: #f0fdf4;
+  --danger-light: #b91c1c;
+  --danger-bg-light: #fef2f2;
+  --warn-light: #b45309;
+  --warn-bg-light: #fffbeb;
+
+  /* Raw Dark Tokens */
+  --bg-page-dark: #111318;
+  --bg-surface-dark: #181b22;
+  --bg-subtle-dark: #20242e;
+  --bg-elevated-dark: #1e222b;
+  --border-dark: #2c3240;
+  --border-strong-dark: #3f4759;
+
+  --text-primary-dark: #f3f4f6;
+  --text-secondary-dark: #cbd5e1;
+  --text-muted-dark: #94a3b8;
+
+  --accent-dark: #7c9bff;
+  --accent-hover-dark: #9cb4ff;
+  --accent-soft-dark: #1c2540;
+  --accent-ink-dark: #0b1020;
+
+  --masc-dark: #60a5fa;
+  --masc-bg-dark: #172554;
+  --fem-dark: #fb7185;
+  --fem-bg-dark: #4c0519;
+  --neut-dark: #34d399;
+  --neut-bg-dark: #064e3b;
+  --plur-dark: #fbbf24;
+  --plur-bg-dark: #451a03;
+
+  --success-dark: #4ade80;
+  --success-bg-dark: #052e16;
+  --danger-dark: #f87171;
+  --danger-bg-dark: #450a0a;
+  --warn-dark: #fbbf24;
+  --warn-bg-dark: #451a03;
+
+  /* Default (Light) fallback */
+  --bg-page: var(--bg-page-light);
+  --bg-surface: var(--bg-surface-light);
+  --bg-subtle: var(--bg-subtle-light);
+  --bg-elevated: var(--bg-elevated-light);
+  --border: var(--border-light);
+  --border-strong: var(--border-strong-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --text-muted: var(--text-muted-light);
+  --accent: var(--accent-light);
+  --accent-hover: var(--accent-hover-light);
+  --accent-soft: var(--accent-soft-light);
+  --accent-ink: var(--accent-ink-light);
+  --masc: var(--masc-light);
+  --masc-bg: var(--masc-bg-light);
+  --fem: var(--fem-light);
+  --fem-bg: var(--fem-bg-light);
+  --neut: var(--neut-light);
+  --neut-bg: var(--neut-bg-light);
+  --plur: var(--plur-light);
+  --plur-bg: var(--plur-bg-light);
+  --success: var(--success-light);
+  --success-bg: var(--success-bg-light);
+  --danger: var(--danger-light);
+  --danger-bg: var(--danger-bg-light);
+  --warn: var(--warn-light);
+  --warn-bg: var(--warn-bg-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg-page: var(--bg-page-dark);
+    --bg-surface: var(--bg-surface-dark);
+    --bg-subtle: var(--bg-subtle-dark);
+    --bg-elevated: var(--bg-elevated-dark);
+    --border: var(--border-dark);
+    --border-strong: var(--border-strong-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --text-muted: var(--text-muted-dark);
+    --accent: var(--accent-dark);
+    --accent-hover: var(--accent-hover-dark);
+    --accent-soft: var(--accent-soft-dark);
+    --accent-ink: var(--accent-ink-dark);
+    --masc: var(--masc-dark);
+    --masc-bg: var(--masc-bg-dark);
+    --fem: var(--fem-dark);
+    --fem-bg: var(--fem-bg-dark);
+    --neut: var(--neut-dark);
+    --neut-bg: var(--neut-bg-dark);
+    --plur: var(--plur-dark);
+    --plur-bg: var(--plur-bg-dark);
+    --success: var(--success-dark);
+    --success-bg: var(--success-bg-dark);
+    --danger: var(--danger-dark);
+    --danger-bg: var(--danger-bg-dark);
+    --warn: var(--warn-dark);
+    --warn-bg: var(--warn-bg-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg-page: light-dark(var(--bg-page-light), var(--bg-page-dark));
+    --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+    --bg-subtle: light-dark(var(--bg-subtle-light), var(--bg-subtle-dark));
+    --bg-elevated: light-dark(var(--bg-elevated-light), var(--bg-elevated-dark));
+    --border: light-dark(var(--border-light), var(--border-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+    --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+    --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+    --accent: light-dark(var(--accent-light), var(--accent-dark));
+    --accent-hover: light-dark(var(--accent-hover-light), var(--accent-hover-dark));
+    --accent-soft: light-dark(var(--accent-soft-light), var(--accent-soft-dark));
+    --accent-ink: light-dark(var(--accent-ink-light), var(--accent-ink-dark));
+    --masc: light-dark(var(--masc-light), var(--masc-dark));
+    --masc-bg: light-dark(var(--masc-bg-light), var(--masc-bg-dark));
+    --fem: light-dark(var(--fem-light), var(--fem-dark));
+    --fem-bg: light-dark(var(--fem-bg-light), var(--fem-bg-dark));
+    --neut: light-dark(var(--neut-light), var(--neut-dark));
+    --neut-bg: light-dark(var(--neut-bg-light), var(--neut-bg-dark));
+    --plur: light-dark(var(--plur-light), var(--plur-dark));
+    --plur-bg: light-dark(var(--plur-bg-light), var(--plur-bg-dark));
+    --success: light-dark(var(--success-light), var(--success-dark));
+    --success-bg: light-dark(var(--success-bg-light), var(--success-bg-dark));
+    --danger: light-dark(var(--danger-light), var(--danger-dark));
+    --danger-bg: light-dark(var(--danger-bg-light), var(--danger-bg-dark));
+    --warn: light-dark(var(--warn-light), var(--warn-dark));
+    --warn-bg: light-dark(var(--warn-bg-light), var(--warn-bg-dark));
+  }
+
+  /* MANDATORY: Keep base color-scheme light dark and mirror meta[name="color-scheme"] override */
+  color-scheme: light dark;
+  accent-color: var(--accent);
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Newsreader', 'Georgia', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
+  --shadow-md: 0 8px 24px rgb(0 0 0 / 0.08);
+}
